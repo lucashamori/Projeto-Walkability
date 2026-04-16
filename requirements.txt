@@ -1,0 +1,8 @@
+pandas
+geopandas
+osmnx
+duckdb
+scikit-learn
+folium
+matplotlib
+jupyter
